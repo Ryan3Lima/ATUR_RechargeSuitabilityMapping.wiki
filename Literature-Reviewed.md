@@ -4,7 +4,7 @@
 
 * GIS-based MCDA (multi-criterion decision analysis) 
 * There are no guidelines or a common understanding on how suitability mapping should be conducted, and there is considerable variability as to what factors are assessed and how they are weighted.
-* 
+* Even among experts, the importance of various criterion is highly debatable([!Chowdhury et al., 2010]()) 
 
 **Quotes**
 
